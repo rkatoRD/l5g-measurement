@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# marimo のキャッシュ
+__marimo__/
+
+# macOS
+.DS_Store
+
+# 測定データ(ファイルは手元に残り、git の対象から外れるだけ)
+/result/
